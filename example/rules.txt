@@ -1,0 +1,1 @@
+Start with <label class="setting">. Use one span containing a strong for the label and a small for the description. Then use a native input with class switch, type checkbox, role switch and name digest. Do not add custom styles or scripts. The shared stylesheet owns all colors, spacing, focus and checked states.

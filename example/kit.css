@@ -1,0 +1,7 @@
+.setting { --ink:#182720; --muted:#59665d; --active:#186247; --gap:16px; display:flex; align-items:center; justify-content:space-between; gap:var(--gap); background:#f4f4ec; color:var(--ink); padding:24px; border-radius:16px; font:16px/1.5 system-ui,sans-serif }
+.setting small { display:block; color:var(--muted); font-size:14px }
+.setting .switch { appearance:none; margin:0; border:0; width:46px; height:28px; flex:none; background:var(--muted); border-radius:20px; cursor:pointer }
+.setting .switch::before { content:""; display:block; width:22px; height:22px; margin:3px; background:white; border-radius:50% }
+.setting .switch:checked { background:var(--active) }
+.setting .switch:checked::before { transform:translateX(18px) }
+.setting .switch:focus-visible { outline:2px solid var(--ink); outline-offset:4px }
