@@ -1,1 +1,0 @@
-Add a weekly digest switch to an email preferences page. Only return a single line of HTML, no markdown. Show the label Weekly digest and the description Every Monday at 9 am. The switch starts on. Use the supplied UI kit and preserve its accessibility contract.
